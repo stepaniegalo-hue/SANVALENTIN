@@ -1,0 +1,16 @@
+.btn a {
+        align-items: center;
+        align-content: center;
+        align-self: center;
+        alignment-baseline: central;
+        text-align: center;
+        align-content: center;
+
+}
+
+.container .btn {
+     display: flex;
+    flex-direction: center;
+    text-align: center;
+    align-items: center;
+}

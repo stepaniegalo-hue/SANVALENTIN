@@ -1,0 +1,118 @@
+
+.btn {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:white;
+}
+
+/* ...existing code... */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px auto; /* centra el contenedor en la página */
+    width: 100%;
+}
+
+.container .tenor-gif-embed {
+    display: flex;
+    max-width: 50px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 20px;          /* ajusta espacio entre botones */
+    align-items: center;
+    justify-content: center; /* centra SI y NO dentro del contenedor */
+    width: 100%;
+}
+
+/* ...existing code... */
+
+.btn a {
+    text-decoration: none;
+    color: #111;
+    background-color: #706d6d;
+    padding: 10px 25px;
+    border-radius: 10px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0, 0, 0.3);
+    /* removed invalid 'position: center' */
+}
+
+.btn {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:white;
+}
+
+/* ...existing code... */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px auto; /* centra el contenedor en la página */
+    width: 100%;
+}
+
+.container .tenor-gif-embed {
+    display: flex;
+    max-width: 50px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 20px;          /* ajusta espacio entre botones */
+    align-items: center;
+    justify-content: center; /* centra SI y NO dentro del contenedor */
+    width: 100%;
+}
+
+/* ...existing code... */
+
+.btn a {
+    text-decoration: none;
+    color: #111;
+    background-color: #706d6d;
+    padding: 10px 25px;
+    border-radius: 10px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0, 0, 0.3);
+    /* removed invalid 'position: center' */
+}
+
+   body{
+        background-color: #eaeaea;
+        font-family: 'Georgia', serif;
+        text-align: center;
+       margin: 0;
+        padding: 0;
+    }
